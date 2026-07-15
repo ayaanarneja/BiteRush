@@ -1,0 +1,13 @@
+:root {
+  --font-family: 'Plus Jakarta Sans', sans-serif;
+  --primary-color: #FF6B35;
+  --bg-light: #FFF9F4;
+  --bg-dark: #121212;
+  --card-light: #FFFFFF;
+  --card-dark: #1F1F1F;
+  --text-light: #1F1F1F;
+  --text-dark: #F5F5F5;
+  --muted-light: #777777;
+  --muted-dark: #AAAAAA;
+  --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}

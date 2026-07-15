@@ -1,0 +1,61 @@
+@import './variables.css';
+
+body {
+  font-family: var(--font-family) !important;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.v-application {
+  font-family: var(--font-family) !important;
+}
+
+/* Hover scales and global custom animations */
+.hover-scale {
+  transition: var(--transition-smooth) !important;
+}
+
+.hover-scale:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(255, 107, 53, 0.12) !important;
+}
+
+.img-hover-zoom {
+  overflow: hidden;
+}
+
+.img-hover-zoom .v-img {
+  transition: var(--transition-smooth);
+}
+
+.img-hover-zoom:hover .v-img {
+  transform: scale(1.08);
+}
+
+/* Scrollbars styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E0E0E0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF6B35;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;  /* IE/Edge */
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
